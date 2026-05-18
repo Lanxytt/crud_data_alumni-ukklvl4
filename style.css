@@ -1,0 +1,167 @@
+/* Reset dasar */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 300ms;
+}
+
+
+/* Buat body menutupi seluruh tinggi layar dan atur background */
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    /* PROPERTI GAMBAR DI SINI */
+    background-image: url("bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* Overlay semi-transparan untuk memudahkan pembacaan teks */
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* Lapisan gelap 50% */
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+    /* Koreksi: Pastikan overlay menutupi seluruh viewport */
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* Heading */
+
+h2 {
+    margin-bottom: 20px;
+    color: #fafafa;
+}
+
+
+/* Tabel */
+
+table {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #8c0101;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+/* Link */
+
+a {
+    text-decoration: none;
+    color: #007BFF;
+}
+
+
+/* Link Tambah Data (jika menggunakan ID 'tambahdata') */
+
+#tambahdata {
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    color: #7c0909;
+    /* Pastikan teks link tetap terlihat */
+    display: inline-block;
+    /* Agar padding berfungsi */
+    margin-bottom: 10px;
+}
+
+#tambahdata:hover {
+    background-color: #cdcdcd;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Form (tambah.php, edit.php, search form) */
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+
+/* Tambahan untuk form pencarian agar bisa sejajar (jika menggunakan class .search-form di index.php) */
+
+.search-form {
+    max-width: 1100px;
+    /* Lebar sesuai tabel */
+    display: flex;
+    gap: 10px;
+    background: none;
+    /* Hilangkan background putih jika sudah ada form input di index.php */
+    box-shadow: none;
+    margin-bottom: 15px;
+}
+
+form input,
+form textarea,
+form button,
+select {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+form button {
+    background-color: #cd0303;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+p {
+    color: #fafafa;
+    margin-top: 10px;
+}
